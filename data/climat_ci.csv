@@ -1,0 +1,716 @@
+date,ville,pays,latitude,longitude,pluie,temperature,humidite,saison,pluie_mensuelle,secheresse,inondation
+2015-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.63,27.21,69.14,Grande saison sèche,18.9,True,False
+2015-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.58,27.24,81.09,Grande saison sèche,107.4,False,False
+2015-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.09,27.33,83.64,Grande saison sèche,212.7,False,False
+2015-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.39,26.97,86.54,Grande saison sèche,191.7,False,False
+2015-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.2,26.63,87.76,Grande saison des pluies,156.0,False,False
+2015-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,12.55,25.39,89.16,Grande saison des pluies,376.5,False,True
+2015-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.42,24.59,89.68,Grande saison des pluies,72.6,False,False
+2015-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.77,24.34,88.44,Petite saison sèche,23.1,True,False
+2015-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.52,25.09,85.19,Petite saison sèche,45.6,True,False
+2015-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.63,26.06,86.76,Petite saison des pluies,228.9,False,True
+2015-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.9,26.57,85.84,Petite saison des pluies,177.0,False,False
+2015-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.07,25.71,72.62,Grande saison sèche,32.1,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.55,26.09,83.81,Grande saison sèche,136.5,False,False
+2016-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.45,27.08,67.7,Grande saison sèche,13.5,True,False
+2016-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.57,28.41,73.66,Grande saison sèche,47.1,True,False
+2016-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.15,28.4,79.62,Grande saison sèche,124.50000000000001,False,False
+2016-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.83,27.96,83.79,Grande saison sèche,114.9,False,False
+2016-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.46,26.84,86.65,Grande saison des pluies,223.8,False,False
+2016-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.58,25.6,87.92,Grande saison des pluies,227.4,False,False
+2016-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.53,24.78,87.92,Grande saison des pluies,45.9,True,False
+2016-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.9,25.01,84.16,Petite saison sèche,57.0,True,False
+2016-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.08,25.49,84.63,Petite saison sèche,122.4,False,False
+2016-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.68,26.28,86.03,Petite saison des pluies,170.39999999999998,False,False
+2016-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.62,26.99,84.56,Petite saison des pluies,108.60000000000001,False,False
+2016-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.38,26.84,82.98,Grande saison sèche,71.39999999999999,False,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,3.69,26.63,82.49,Grande saison sèche,110.7,False,False
+2017-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.89,27.24,79.33,Grande saison sèche,86.7,False,False
+2017-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.06,27.48,80.54,Grande saison sèche,61.800000000000004,True,False
+2017-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.3,27.36,83.86,Grande saison sèche,99.0,False,False
+2017-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.45,27.28,85.66,Grande saison sèche,163.5,False,False
+2017-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.75,26.91,86.63,Grande saison des pluies,172.5,False,False
+2017-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,9.69,25.83,89.28,Grande saison des pluies,290.7,False,True
+2017-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.39,24.71,88.11,Grande saison des pluies,71.7,False,False
+2017-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.07,24.48,86.76,Petite saison sèche,62.099999999999994,True,False
+2017-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.34,25.27,85.35,Petite saison sèche,100.19999999999999,False,False
+2017-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.61,25.98,87.98,Petite saison des pluies,228.3,False,False
+2017-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.62,26.26,86.8,Petite saison des pluies,168.6,False,False
+2017-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.19,26.33,83.16,Grande saison sèche,65.7,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.36,26.25,85.31,Grande saison sèche,130.8,False,False
+2018-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.38,26.82,79.95,Grande saison sèche,11.4,True,False
+2018-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.66,27.62,81.07,Grande saison sèche,169.8,False,False
+2018-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.19,26.79,85.65,Grande saison sèche,125.70000000000002,False,False
+2018-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.17,26.81,85.86,Grande saison sèche,125.1,False,False
+2018-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.82,26.39,86.91,Grande saison des pluies,204.60000000000002,False,False
+2018-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.49,25.66,88.26,Grande saison des pluies,224.70000000000002,False,False
+2018-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.65,24.84,88.78,Grande saison des pluies,109.5,False,False
+2018-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.62,24.77,85.29,Petite saison sèche,78.60000000000001,False,False
+2018-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.39,25.21,87.51,Petite saison sèche,101.7,False,False
+2018-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.75,26.11,86.73,Petite saison des pluies,172.5,False,False
+2018-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.84,26.71,85.3,Petite saison des pluies,145.2,False,False
+2018-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.18,27.11,79.01,Grande saison sèche,35.4,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.16,26.23,85.04,Grande saison sèche,124.80000000000001,False,False
+2019-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.05,27.91,75.34,Grande saison sèche,31.5,True,False
+2019-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.1,28.28,77.2,Grande saison sèche,63.0,True,False
+2019-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.52,28.1,78.4,Grande saison sèche,105.6,False,False
+2019-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.27,27.5,86.04,Grande saison sèche,218.1,False,False
+2019-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.75,26.96,86.91,Grande saison des pluies,232.5,False,True
+2019-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.02,25.8,88.55,Grande saison des pluies,180.6,False,False
+2019-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.81,24.88,88.81,Grande saison des pluies,84.3,False,False
+2019-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.74,24.75,86.21,Petite saison sèche,52.2,True,False
+2019-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.36,25.69,86.72,Petite saison sèche,160.8,False,False
+2019-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,9.83,25.69,89.32,Petite saison des pluies,294.9,False,True
+2019-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.38,26.85,85.61,Petite saison des pluies,131.4,False,False
+2019-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.74,27.05,81.48,Grande saison sèche,52.2,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.47,26.61,84.25,Grande saison sèche,134.1,False,False
+2020-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.3,27.06,74.35,Grande saison sèche,9.0,True,False
+2020-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.79,28.87,72.98,Grande saison sèche,23.700000000000003,True,False
+2020-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.93,27.79,82.83,Grande saison sèche,147.89999999999998,False,False
+2020-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.16,27.4,85.36,Grande saison sèche,124.80000000000001,False,False
+2020-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.72,27.18,86.2,Grande saison des pluies,201.6,False,False
+2020-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,10.77,25.82,88.01,Grande saison des pluies,323.09999999999997,False,True
+2020-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.04,24.52,88.64,Grande saison des pluies,91.2,False,False
+2020-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.55,24.24,84.48,Petite saison sèche,16.5,True,False
+2020-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.36,25.36,85.1,Petite saison sèche,130.8,False,False
+2020-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,9.84,25.97,86.66,Petite saison des pluies,295.2,False,True
+2020-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.62,26.44,85.92,Petite saison des pluies,138.6,False,False
+2020-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.86,26.45,85.98,Grande saison sèche,85.8,False,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.41,26.41,83.91,Grande saison sèche,132.3,False,False
+2021-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.72,26.46,86.06,Grande saison sèche,111.60000000000001,False,False
+2021-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.0,26.9,85.29,Grande saison sèche,120.0,False,False
+2021-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.57,26.57,86.77,Grande saison sèche,137.10000000000002,False,False
+2021-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.96,26.9,87.54,Grande saison sèche,148.8,False,False
+2021-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.7,26.71,87.87,Grande saison des pluies,141.0,False,False
+2021-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.97,26.0,87.39,Grande saison des pluies,209.1,False,False
+2021-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.49,24.91,87.49,Grande saison des pluies,164.70000000000002,False,False
+2021-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.73,24.8,88.06,Petite saison sèche,111.9,False,False
+2021-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.88,25.29,89.58,Petite saison sèche,206.4,False,False
+2021-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.69,26.09,88.59,Petite saison des pluies,200.70000000000002,False,False
+2021-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.92,26.42,86.87,Petite saison des pluies,147.6,False,False
+2021-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.05,27.17,82.05,Grande saison sèche,61.49999999999999,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.89,26.18,86.97,Grande saison sèche,146.7,False,False
+2022-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.32,26.42,78.95,Grande saison sèche,39.6,True,False
+2022-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.56,27.52,81.29,Grande saison sèche,46.800000000000004,True,False
+2022-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.49,27.3,82.24,Grande saison sèche,104.7,False,False
+2022-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.69,26.89,85.17,Grande saison sèche,170.70000000000002,False,False
+2022-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.84,26.56,87.29,Grande saison des pluies,235.2,False,True
+2022-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,13.76,25.78,87.2,Grande saison des pluies,412.8,False,True
+2022-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.91,24.72,86.86,Grande saison des pluies,117.30000000000001,False,False
+2022-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.48,23.92,89.04,Petite saison sèche,74.4,False,False
+2022-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.83,24.67,89.16,Petite saison sèche,114.9,False,False
+2022-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,8.22,26.0,87.51,Petite saison des pluies,246.60000000000002,False,True
+2022-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.02,26.45,85.18,Petite saison des pluies,150.6,False,False
+2022-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.61,26.22,82.33,Grande saison sèche,48.300000000000004,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.9,26.03,85.2,Grande saison sèche,147.0,False,False
+2023-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.97,26.52,79.99,Grande saison sèche,29.099999999999998,True,False
+2023-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.58,27.59,80.19,Grande saison sèche,47.400000000000006,True,False
+2023-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,8.45,26.99,84.99,Grande saison sèche,253.49999999999997,False,True
+2023-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.84,26.9,86.4,Grande saison sèche,235.2,False,True
+2023-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,8.54,27.1,86.1,Grande saison des pluies,256.2,False,True
+2023-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,15.45,25.76,88.39,Grande saison des pluies,463.5,False,True
+2023-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,7.07,25.36,90.88,Grande saison des pluies,212.10000000000002,False,False
+2023-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.85,24.92,90.19,Petite saison sèche,55.5,True,False
+2023-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.46,25.56,89.91,Petite saison sèche,103.8,False,False
+2023-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,8.32,26.16,88.64,Petite saison des pluies,249.60000000000002,False,True
+2023-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.81,26.88,86.77,Petite saison des pluies,174.29999999999998,False,False
+2023-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.06,26.87,77.46,Grande saison sèche,31.8,True,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,5.88,26.38,85.85,Grande saison sèche,176.4,False,False
+2024-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.97,27.47,80.38,Grande saison sèche,59.1,True,False
+2024-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.84,28.45,77.79,Grande saison sèche,25.2,True,False
+2024-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.83,28.26,82.51,Grande saison sèche,144.9,False,False
+2024-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.34,28.66,81.06,Grande saison sèche,100.19999999999999,False,False
+2024-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.96,27.83,84.85,Grande saison des pluies,208.8,False,False
+2024-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.73,26.48,87.68,Grande saison des pluies,201.9,False,False
+2024-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.34,25.29,86.22,Grande saison des pluies,40.2,True,False
+2024-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.57,25.2,82.9,Petite saison sèche,47.1,True,False
+2024-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.64,26.27,79.34,Petite saison sèche,49.199999999999996,True,False
+2024-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,15.92,26.42,86.15,Petite saison des pluies,477.6,False,True
+2024-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.45,26.87,84.85,Petite saison des pluies,73.5,False,False
+2024-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.28,26.82,80.19,Grande saison sèche,68.39999999999999,False,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,4.18,26.99,82.85,Grande saison sèche,125.39999999999999,False,False
+2025-01-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.23,27.17,80.61,Grande saison sèche,36.9,True,False
+2025-02-01,Abidjan,Côte d'Ivoire,5.36,-4.01,1.81,27.72,80.62,Grande saison sèche,54.300000000000004,True,False
+2025-03-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.77,27.29,84.69,Grande saison sèche,113.1,False,False
+2025-04-01,Abidjan,Côte d'Ivoire,5.36,-4.01,4.61,27.51,84.46,Grande saison sèche,138.3,False,False
+2025-05-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.4,27.06,84.91,Grande saison des pluies,192.0,False,False
+2025-06-01,Abidjan,Côte d'Ivoire,5.36,-4.01,10.03,26.12,87.72,Grande saison des pluies,300.9,False,True
+2025-07-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.66,24.7,86.06,Grande saison des pluies,19.8,True,False
+2025-08-01,Abidjan,Côte d'Ivoire,5.36,-4.01,0.72,24.63,83.81,Petite saison sèche,21.599999999999998,True,False
+2025-09-01,Abidjan,Côte d'Ivoire,5.36,-4.01,2.46,25.83,81.74,Petite saison sèche,73.8,False,False
+2025-10-01,Abidjan,Côte d'Ivoire,5.36,-4.01,6.05,26.43,83.83,Petite saison des pluies,181.5,False,False
+2025-11-01,Abidjan,Côte d'Ivoire,5.36,-4.01,5.35,26.99,82.38,Petite saison des pluies,160.5,False,False
+2025-12-01,Abidjan,Côte d'Ivoire,5.36,-4.01,3.35,26.85,83.35,Grande saison sèche,100.5,False,False
+,Abidjan,Côte d'Ivoire,5.36,-4.01,3.87,26.51,83.7,Grande saison sèche,116.10000000000001,False,False
+2015-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.14,24.58,49.01,Grande saison sèche,4.2,True,False
+2015-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.11,27.32,68.11,Grande saison sèche,93.3,False,False
+2015-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.16,27.74,68.2,Grande saison sèche,94.80000000000001,False,False
+2015-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.65,27.37,77.26,Grande saison sèche,109.5,False,False
+2015-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.34,26.79,82.08,Grande saison des pluies,130.2,False,False
+2015-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.85,25.61,85.62,Grande saison des pluies,145.5,False,False
+2015-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.75,25.54,82.88,Grande saison des pluies,112.5,False,False
+2015-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.5,25.66,80.5,Petite saison sèche,105.0,False,False
+2015-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.75,26.26,79.55,Petite saison sèche,202.5,False,True
+2015-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,8.09,25.68,86.65,Petite saison des pluies,242.7,False,True
+2015-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.75,25.41,80.27,Petite saison des pluies,82.5,False,False
+2015-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.16,23.1,56.72,Grande saison sèche,4.8,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,3.68,25.91,74.73,Grande saison sèche,110.4,False,False
+2016-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.02,25.89,36.29,Grande saison sèche,0.6,True,False
+2016-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.28,28.59,35.85,Grande saison sèche,8.4,True,False
+2016-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.97,29.51,63.1,Grande saison sèche,89.10000000000001,False,False
+2016-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.71,29.14,70.35,Grande saison sèche,81.3,False,False
+2016-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.24,28.14,74.01,Grande saison des pluies,157.20000000000002,False,False
+2016-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.31,25.66,84.88,Grande saison des pluies,189.29999999999998,False,False
+2016-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.82,25.14,84.92,Grande saison des pluies,144.60000000000002,False,False
+2016-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.56,25.32,84.12,Petite saison sèche,166.79999999999998,False,False
+2016-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.96,25.08,85.56,Petite saison sèche,238.8,False,True
+2016-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.89,25.86,85.19,Petite saison des pluies,206.7,False,True
+2016-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.75,26.12,81.23,Petite saison des pluies,52.5,True,False
+2016-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.84,25.4,66.67,Grande saison sèche,25.2,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,3.79,26.65,71.1,Grande saison sèche,113.7,False,False
+2017-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.35,26.88,48.96,Grande saison sèche,10.5,True,False
+2017-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.62,28.34,57.25,Grande saison sèche,48.6,True,False
+2017-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.71,28.66,68.82,Grande saison sèche,81.3,False,False
+2017-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.97,28.19,73.58,Grande saison sèche,119.10000000000001,False,False
+2017-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.87,27.47,78.21,Grande saison des pluies,146.1,False,False
+2017-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.86,25.59,85.95,Grande saison des pluies,205.8,False,True
+2017-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.69,25.02,85.3,Grande saison des pluies,110.7,False,False
+2017-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.24,25.54,81.12,Petite saison sèche,127.2,False,False
+2017-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.32,25.67,84.14,Petite saison sèche,189.60000000000002,False,False
+2017-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.61,25.97,83.79,Petite saison des pluies,108.3,False,False
+2017-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.76,26.23,78.39,Petite saison des pluies,52.8,True,False
+2017-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.11,27.11,56.43,Grande saison sèche,3.3,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,3.34,26.71,73.55,Grande saison sèche,100.19999999999999,False,False
+2018-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.04,27.29,38.61,Grande saison sèche,1.2,True,False
+2018-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.94,29.29,54.97,Grande saison sèche,148.20000000000002,False,False
+2018-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.36,27.37,75.89,Grande saison sèche,100.8,False,False
+2018-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.15,27.28,77.51,Grande saison sèche,124.50000000000001,False,False
+2018-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.86,26.48,82.39,Grande saison des pluies,145.8,False,False
+2018-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.74,25.52,85.74,Grande saison des pluies,202.20000000000002,False,True
+2018-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.88,24.69,86.98,Grande saison des pluies,146.4,False,False
+2018-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.69,24.79,84.78,Petite saison sèche,170.70000000000002,False,False
+2018-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.72,24.78,88.39,Petite saison sèche,201.6,False,True
+2018-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.74,25.56,85.58,Petite saison des pluies,172.20000000000002,False,False
+2018-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.61,25.96,82.17,Petite saison des pluies,48.300000000000004,True,False
+2018-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.28,25.5,58.25,Grande saison sèche,8.4,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,4.07,26.19,75.18,Grande saison sèche,122.10000000000001,False,False
+2019-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.39,26.94,44.54,Grande saison sèche,11.700000000000001,True,False
+2019-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.37,27.93,57.76,Grande saison sèche,71.10000000000001,False,False
+2019-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.44,28.96,60.13,Grande saison sèche,73.2,False,False
+2019-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.25,27.6,79.31,Grande saison sèche,217.5,False,True
+2019-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.31,26.89,81.94,Grande saison des pluies,99.3,False,False
+2019-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.41,25.92,85.92,Grande saison des pluies,192.3,False,False
+2019-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.4,25.2,85.65,Grande saison des pluies,162.0,False,False
+2019-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.95,24.89,85.6,Petite saison sèche,178.5,False,False
+2019-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,12.28,25.2,87.62,Petite saison sèche,368.4,False,True
+2019-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.27,25.37,87.53,Petite saison des pluies,218.1,False,True
+2019-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.81,26.02,83.16,Petite saison des pluies,54.300000000000004,True,False
+2019-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.3,25.36,68.32,Grande saison sèche,9.0,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,4.59,26.35,75.68,Grande saison sèche,137.7,False,False
+2020-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.04,25.37,51.58,Grande saison sèche,1.2,True,False
+2020-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.72,27.95,42.17,Grande saison sèche,21.599999999999998,True,False
+2020-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.05,28.21,72.34,Grande saison sèche,121.5,False,False
+2020-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.86,27.49,78.53,Grande saison sèche,115.8,False,False
+2020-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.93,27.01,83.2,Grande saison des pluies,177.89999999999998,False,False
+2020-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.92,25.65,86.95,Grande saison des pluies,237.6,False,True
+2020-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.65,24.72,86.83,Grande saison des pluies,139.5,False,False
+2020-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.23,24.59,83.65,Petite saison sèche,96.9,False,False
+2020-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.87,25.22,85.35,Petite saison sèche,176.1,False,False
+2020-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.89,25.44,85.41,Petite saison des pluies,176.7,False,False
+2020-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.75,26.26,76.25,Petite saison des pluies,22.5,True,False
+2020-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.49,26.87,67.48,Grande saison sèche,74.7,False,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,3.79,26.22,75.08,Grande saison sèche,113.7,False,False
+2021-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.07,27.58,57.25,Grande saison sèche,32.1,True,False
+2021-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.97,28.83,57.65,Grande saison sèche,59.1,True,False
+2021-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.56,28.33,69.38,Grande saison sèche,76.8,False,False
+2021-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.04,27.71,76.12,Grande saison sèche,151.2,False,False
+2021-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.5,27.64,76.91,Grande saison des pluies,105.0,False,False
+2021-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,9.49,26.03,83.65,Grande saison des pluies,284.7,False,True
+2021-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.24,24.77,87.18,Grande saison des pluies,187.20000000000002,False,False
+2021-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.59,24.77,87.28,Petite saison sèche,227.7,False,True
+2021-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,11.32,25.24,86.42,Petite saison sèche,339.6,False,True
+2021-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.33,25.75,86.39,Petite saison des pluies,159.9,False,False
+2021-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.94,25.79,85.13,Petite saison des pluies,88.2,False,False
+2021-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.15,25.25,73.62,Grande saison sèche,4.5,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,4.76,26.46,77.35,Grande saison sèche,142.79999999999998,False,False
+2022-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.5,24.92,56.16,Grande saison sèche,15.0,True,False
+2022-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.68,28.4,53.1,Grande saison sèche,20.400000000000002,True,False
+2022-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.8,28.55,69.38,Grande saison sèche,84.0,False,False
+2022-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.26,27.22,78.13,Grande saison sèche,157.79999999999998,False,False
+2022-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.59,25.92,86.94,Grande saison des pluies,227.7,False,True
+2022-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,7.64,25.23,86.7,Grande saison des pluies,229.2,False,True
+2022-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.98,24.66,86.84,Grande saison des pluies,119.4,False,False
+2022-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.19,24.59,86.59,Petite saison sèche,185.70000000000002,False,False
+2022-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,13.89,24.69,87.83,Petite saison sèche,416.70000000000005,False,True
+2022-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.24,25.41,86.11,Petite saison des pluies,157.20000000000002,False,False
+2022-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.87,25.33,79.16,Petite saison des pluies,56.1,True,False
+2022-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.29,24.23,70.42,Grande saison sèche,8.7,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,4.67,25.74,77.42,Grande saison sèche,140.1,False,False
+2023-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.2,25.52,59.49,Grande saison sèche,6.0,True,False
+2023-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.84,28.14,59.14,Grande saison sèche,25.2,True,False
+2023-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,9.26,27.07,77.94,Grande saison sèche,277.8,False,True
+2023-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.68,26.75,82.76,Grande saison sèche,110.4,False,False
+2023-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.98,26.61,85.57,Grande saison des pluies,179.4,False,False
+2023-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,9.88,25.49,88.18,Grande saison des pluies,296.40000000000003,False,True
+2023-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.38,25.56,87.75,Grande saison des pluies,191.4,False,False
+2023-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.91,25.33,87.47,Petite saison sèche,117.30000000000001,False,False
+2023-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.19,25.8,86.85,Petite saison sèche,125.70000000000002,False,False
+2023-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.13,25.88,86.62,Petite saison des pluies,153.9,False,False
+2023-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.91,26.26,85.41,Petite saison des pluies,117.30000000000001,False,False
+2023-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.54,24.82,66.38,Grande saison sèche,16.200000000000003,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,4.51,26.09,79.56,Grande saison sèche,135.29999999999998,False,False
+2024-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.37,27.08,54.48,Grande saison sèche,11.1,True,False
+2024-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.34,29.37,47.54,Grande saison sèche,10.200000000000001,True,False
+2024-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.15,28.85,72.88,Grande saison sèche,154.5,False,False
+2024-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.8,28.89,74.18,Grande saison sèche,84.0,False,False
+2024-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.5,28.77,73.62,Grande saison des pluies,75.0,False,False
+2024-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.89,26.8,81.86,Grande saison des pluies,176.7,False,False
+2024-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.93,26.14,80.66,Grande saison des pluies,87.9,False,False
+2024-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.98,26.62,76.74,Petite saison sèche,119.4,False,False
+2024-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.24,26.42,79.52,Petite saison sèche,127.2,False,False
+2024-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,6.6,26.14,84.79,Petite saison des pluies,198.0,False,False
+2024-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.39,26.61,68.53,Petite saison des pluies,11.700000000000001,True,False
+2024-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.01,26.99,44.83,Grande saison sèche,0.3,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,2.94,27.38,70.03,Grande saison sèche,88.2,False,False
+2025-01-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.11,28.78,38.71,Grande saison sèche,3.3,True,False
+2025-02-01,Bouake,Côte d'Ivoire,7.69,-5.03,0.82,30.14,47.56,Grande saison sèche,24.599999999999998,True,False
+2025-03-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.51,29.18,67.22,Grande saison sèche,105.3,False,False
+2025-04-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.17,29.68,64.9,Grande saison sèche,65.1,False,False
+2025-05-01,Bouake,Côte d'Ivoire,7.69,-5.03,4.3,28.44,71.18,Grande saison des pluies,129.0,False,False
+2025-06-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.33,26.68,80.79,Grande saison des pluies,159.9,False,False
+2025-07-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.94,26.56,73.63,Grande saison des pluies,58.199999999999996,True,False
+2025-08-01,Bouake,Côte d'Ivoire,7.69,-5.03,2.42,27.1,69.73,Petite saison sèche,72.6,False,False
+2025-09-01,Bouake,Côte d'Ivoire,7.69,-5.03,8.74,26.4,79.15,Petite saison sèche,262.2,False,True
+2025-10-01,Bouake,Côte d'Ivoire,7.69,-5.03,5.62,25.63,84.06,Petite saison des pluies,168.6,False,False
+2025-11-01,Bouake,Côte d'Ivoire,7.69,-5.03,3.02,26.22,77.83,Petite saison des pluies,90.6,False,False
+2025-12-01,Bouake,Côte d'Ivoire,7.69,-5.03,1.65,26.97,65.74,Grande saison sèche,49.5,True,False
+,Bouake,Côte d'Ivoire,7.69,-5.03,3.31,27.63,68.47,Grande saison sèche,99.3,False,False
+2015-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,24.33,29.98,Grande saison sèche,0.3,True,False
+2015-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.01,27.87,43.92,Grande saison sèche,30.3,True,False
+2015-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.75,29.37,40.32,Grande saison sèche,22.5,True,False
+2015-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.34,29.16,58.84,Grande saison sèche,40.2,True,False
+2015-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.01,28.46,67.36,Grande saison des pluies,90.3,False,False
+2015-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.16,27.88,69.09,Grande saison des pluies,64.80000000000001,False,False
+2015-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.42,26.96,72.46,Grande saison des pluies,102.6,False,False
+2015-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,7.16,25.72,79.26,Petite saison sèche,214.8,False,True
+2015-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.92,25.67,81.45,Petite saison sèche,117.6,False,False
+2015-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.11,26.28,79.09,Petite saison des pluies,123.30000000000001,False,False
+2015-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.68,25.94,59.43,Petite saison des pluies,20.400000000000002,True,False
+2015-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,23.45,40.38,Grande saison sèche,0.3,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,2.31,26.74,60.19,Grande saison sèche,69.3,False,False
+2016-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.15,24.89,29.37,Grande saison sèche,4.5,True,False
+2016-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,27.0,21.08,Grande saison sèche,0.0,True,False
+2016-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.72,30.91,37.42,Grande saison sèche,21.599999999999998,True,False
+2016-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.58,31.2,53.36,Grande saison sèche,47.400000000000006,False,False
+2016-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.11,30.17,60.01,Grande saison des pluies,93.3,False,False
+2016-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.66,26.87,74.37,Grande saison des pluies,139.8,False,False
+2016-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,5.5,25.26,82.2,Grande saison des pluies,165.0,False,True
+2016-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,7.34,25.09,83.76,Petite saison sèche,220.2,False,True
+2016-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.91,25.13,82.3,Petite saison sèche,117.30000000000001,False,False
+2016-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.7,26.68,75.41,Petite saison des pluies,81.0,False,False
+2016-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.5,27.48,59.99,Petite saison des pluies,15.0,True,False
+2016-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.03,26.13,41.91,Grande saison sèche,0.8999999999999999,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,2.53,27.23,58.54,Grande saison sèche,75.89999999999999,False,False
+2017-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.05,26.69,28.46,Grande saison sèche,1.5,True,False
+2017-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.17,29.08,29.48,Grande saison sèche,5.1000000000000005,True,False
+2017-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.81,30.65,46.3,Grande saison sèche,24.3,True,False
+2017-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.8,30.27,54.51,Grande saison sèche,84.0,False,False
+2017-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.95,28.89,66.18,Grande saison des pluies,88.5,False,False
+2017-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.69,27.02,73.47,Grande saison des pluies,140.70000000000002,False,False
+2017-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,5.14,25.6,79.69,Grande saison des pluies,154.2,False,True
+2017-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,5.82,25.04,83.66,Petite saison sèche,174.60000000000002,False,True
+2017-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.06,25.68,81.1,Petite saison sèche,181.79999999999998,False,True
+2017-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.49,26.56,74.31,Petite saison des pluies,44.7,False,False
+2017-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.69,26.89,61.24,Petite saison des pluies,20.7,True,False
+2017-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,26.06,38.35,Grande saison sèche,0.0,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,2.56,27.35,59.89,Grande saison sèche,76.8,False,False
+2018-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,25.65,24.02,Grande saison sèche,0.0,True,False
+2018-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.9,28.35,40.01,Grande saison sèche,57.0,False,False
+2018-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.54,28.82,58.99,Grande saison sèche,76.2,False,False
+2018-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.97,28.29,66.09,Grande saison sèche,89.10000000000001,False,False
+2018-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.85,27.6,71.4,Grande saison des pluies,85.5,False,False
+2018-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.18,26.8,74.82,Grande saison des pluies,125.39999999999999,False,False
+2018-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.99,24.81,84.56,Grande saison des pluies,209.70000000000002,False,True
+2018-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,10.93,24.07,87.22,Petite saison sèche,327.9,False,True
+2018-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,8.49,24.4,87.55,Petite saison sèche,254.70000000000002,False,True
+2018-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.12,25.53,82.16,Petite saison des pluies,93.60000000000001,False,False
+2018-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.54,25.45,74.31,Petite saison des pluies,16.200000000000003,True,False
+2018-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,22.55,57.72,Grande saison sèche,0.3,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,3.72,26.01,67.54,Grande saison sèche,111.60000000000001,False,False
+2019-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.06,23.95,43.7,Grande saison sèche,1.7999999999999998,True,False
+2019-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.39,26.77,38.49,Grande saison sèche,11.700000000000001,True,False
+2019-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.59,29.21,43.65,Grande saison sèche,47.7,False,False
+2019-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.61,29.09,65.39,Grande saison sèche,78.3,False,False
+2019-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.9,27.93,72.57,Grande saison des pluies,117.0,False,False
+2019-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.85,27.12,75.78,Grande saison des pluies,115.5,False,False
+2019-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.65,25.84,79.3,Grande saison des pluies,139.5,False,False
+2019-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,11.45,24.52,86.22,Petite saison sèche,343.5,False,True
+2019-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,7.15,25.25,84.7,Petite saison sèche,214.5,False,True
+2019-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,5.47,25.11,85.62,Petite saison des pluies,164.1,False,True
+2019-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.44,25.75,71.49,Petite saison des pluies,13.2,True,False
+2019-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,23.32,56.32,Grande saison sèche,0.3,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,3.49,26.14,67.09,Grande saison sèche,104.7,False,False
+2020-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,23.27,46.23,Grande saison sèche,0.0,True,False
+2020-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.03,26.01,31.16,Grande saison sèche,0.8999999999999999,True,False
+2020-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.09,29.55,51.67,Grande saison sèche,32.7,True,False
+2020-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.53,28.93,64.51,Grande saison sèche,75.89999999999999,False,False
+2020-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.96,28.56,68.97,Grande saison des pluies,88.8,False,False
+2020-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.47,27.35,72.35,Grande saison des pluies,104.10000000000001,False,False
+2020-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,7.1,25.14,82.45,Grande saison des pluies,213.0,False,True
+2020-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,7.06,24.46,85.83,Petite saison sèche,211.79999999999998,False,True
+2020-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.52,24.77,85.69,Petite saison sèche,195.6,False,True
+2020-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.22,25.33,79.57,Petite saison des pluies,186.6,False,True
+2020-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.02,25.08,64.42,Petite saison des pluies,0.6,True,False
+2020-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.28,26.39,52.07,Grande saison sèche,8.4,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,3.12,26.23,65.53,Grande saison sèche,93.60000000000001,False,False
+2021-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.02,26.27,36.42,Grande saison sèche,0.6,True,False
+2021-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.61,28.02,34.62,Grande saison sèche,18.3,True,False
+2021-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.33,29.16,53.83,Grande saison sèche,69.9,False,False
+2021-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.36,29.47,61.54,Grande saison sèche,70.8,False,False
+2021-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.15,28.82,67.01,Grande saison des pluies,94.5,False,False
+2021-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.74,27.21,73.02,Grande saison des pluies,112.2,False,False
+2021-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.07,25.68,79.81,Grande saison des pluies,182.10000000000002,False,True
+2021-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,11.8,24.53,86.28,Petite saison sèche,354.0,False,True
+2021-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.42,25.05,83.94,Petite saison sèche,132.6,False,False
+2021-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.58,25.96,81.24,Petite saison des pluies,107.4,False,False
+2021-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.78,26.14,70.1,Petite saison des pluies,23.400000000000002,True,False
+2021-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,25.53,49.97,Grande saison sèche,0.3,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,3.27,26.81,64.98,Grande saison sèche,98.1,False,False
+2022-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,24.87,33.43,Grande saison sèche,0.3,True,False
+2022-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.14,27.6,27.44,Grande saison sèche,4.2,True,False
+2022-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.1,29.69,52.24,Grande saison sèche,63.0,False,False
+2022-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.1,29.06,62.92,Grande saison sèche,63.0,False,False
+2022-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.94,27.76,71.68,Grande saison des pluies,118.2,False,False
+2022-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.74,26.24,76.86,Grande saison des pluies,142.20000000000002,False,True
+2022-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,5.28,25.48,80.15,Grande saison des pluies,158.4,False,True
+2022-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.94,24.78,83.74,Petite saison sèche,148.20000000000002,False,True
+2022-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,10.22,24.76,85.55,Petite saison sèche,306.6,False,True
+2022-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.84,25.59,78.98,Petite saison des pluies,55.2,False,False
+2022-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.29,25.28,62.27,Petite saison des pluies,8.7,True,False
+2022-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.25,24.72,49.09,Grande saison sèche,7.5,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,3.0,26.31,63.9,Grande saison sèche,90.0,False,False
+2023-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.01,25.86,37.18,Grande saison sèche,0.3,True,False
+2023-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.15,28.97,33.04,Grande saison sèche,4.5,True,False
+2023-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.95,29.39,55.35,Grande saison sèche,88.5,False,False
+2023-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.11,29.88,58.43,Grande saison sèche,33.300000000000004,True,False
+2023-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.09,27.99,73.65,Grande saison des pluies,182.7,False,True
+2023-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.96,26.47,80.35,Grande saison des pluies,118.8,False,False
+2023-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.18,26.44,78.54,Grande saison des pluies,95.4,False,False
+2023-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.73,26.09,80.82,Petite saison sèche,141.9,False,False
+2023-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.64,26.56,78.13,Petite saison sèche,79.2,False,False
+2023-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.26,27.38,72.27,Petite saison des pluies,67.8,False,False
+2023-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.71,28.07,63.53,Petite saison des pluies,51.3,False,False
+2023-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.06,25.97,37.2,Grande saison sèche,1.7999999999999998,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,2.42,27.41,62.53,Grande saison sèche,72.6,False,False
+2024-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,27.24,27.12,Grande saison sèche,0.0,True,False
+2024-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.19,29.06,22.58,Grande saison sèche,5.7,True,False
+2024-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.87,32.28,46.75,Grande saison sèche,26.1,True,False
+2024-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.56,31.23,55.6,Grande saison sèche,46.800000000000004,False,False
+2024-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.76,31.07,57.53,Grande saison des pluies,52.8,False,False
+2024-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.34,28.57,68.42,Grande saison des pluies,100.19999999999999,False,False
+2024-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.81,26.25,80.32,Grande saison des pluies,144.29999999999998,False,True
+2024-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,6.2,25.55,83.96,Petite saison sèche,186.0,False,True
+2024-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,5.98,25.45,84.38,Petite saison sèche,179.4,False,True
+2024-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.98,26.3,79.35,Petite saison des pluies,89.4,False,False
+2024-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.02,26.08,52.68,Petite saison des pluies,0.6,True,False
+2024-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,25.12,38.4,Grande saison sèche,0.0,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,2.32,27.84,58.21,Grande saison sèche,69.6,False,False
+2025-01-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.0,26.52,30.37,Grande saison sèche,0.0,True,False
+2025-02-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.33,28.83,29.71,Grande saison sèche,9.9,True,False
+2025-03-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.32,31.04,52.11,Grande saison sèche,39.6,True,False
+2025-04-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.43,30.86,54.3,Grande saison sèche,72.9,False,False
+2025-05-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.27,29.53,63.21,Grande saison des pluies,68.1,False,False
+2025-06-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.24,28.25,66.96,Grande saison des pluies,97.2,False,False
+2025-07-01,Korhogo,Côte d'Ivoire,9.46,-5.64,4.37,26.05,77.74,Grande saison des pluies,131.1,False,False
+2025-08-01,Korhogo,Côte d'Ivoire,9.46,-5.64,2.74,26.38,74.34,Petite saison sèche,82.2,False,False
+2025-09-01,Korhogo,Côte d'Ivoire,9.46,-5.64,3.93,26.59,74.65,Petite saison sèche,117.9,False,False
+2025-10-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.86,27.72,65.68,Petite saison des pluies,55.800000000000004,False,False
+2025-11-01,Korhogo,Côte d'Ivoire,9.46,-5.64,0.65,28.09,49.84,Petite saison des pluies,19.5,True,False
+2025-12-01,Korhogo,Côte d'Ivoire,9.46,-5.64,1.07,27.0,43.69,Grande saison sèche,32.1,True,False
+,Korhogo,Côte d'Ivoire,9.46,-5.64,2.03,28.06,57.06,Grande saison sèche,60.89999999999999,False,False
+2015-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.24,24.81,80.54,Grande saison sèche,37.2,True,False
+2015-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.04,25.88,87.24,Grande saison sèche,121.2,False,False
+2015-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.98,26.28,86.69,Grande saison sèche,149.4,False,False
+2015-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.05,26.17,87.93,Grande saison sèche,151.5,False,False
+2015-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,7.0,26.22,87.65,Grande saison des pluies,210.0,False,False
+2015-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,14.94,24.7,89.75,Grande saison des pluies,448.2,False,True
+2015-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,7.24,24.15,89.44,Grande saison des pluies,217.20000000000002,False,False
+2015-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.2,23.89,89.21,Petite saison sèche,96.0,False,False
+2015-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,7.29,24.45,89.14,Petite saison sèche,218.7,False,False
+2015-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.79,25.39,89.0,Petite saison des pluies,173.7,False,False
+2015-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.89,25.81,87.31,Petite saison des pluies,116.7,False,False
+2015-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.02,24.99,77.72,Grande saison sèche,30.6,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.46,25.22,86.78,Grande saison sèche,163.8,False,False
+2016-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.0,25.07,78.72,Grande saison sèche,150.0,False,False
+2016-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.75,26.12,83.44,Grande saison sèche,22.5,True,False
+2016-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.24,26.81,87.73,Grande saison sèche,157.20000000000002,False,False
+2016-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.61,26.97,87.82,Grande saison sèche,108.3,False,False
+2016-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,9.6,26.19,88.7,Grande saison des pluies,288.0,False,False
+2016-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,14.07,25.12,88.69,Grande saison des pluies,422.1,False,True
+2016-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.61,24.25,88.94,Grande saison des pluies,168.3,False,False
+2016-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.71,24.05,89.73,Petite saison sèche,201.3,False,False
+2016-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,10.53,24.53,90.09,Petite saison sèche,315.9,False,False
+2016-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.48,25.43,89.56,Petite saison des pluies,254.4,False,False
+2016-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.52,25.93,87.97,Petite saison des pluies,105.6,False,False
+2016-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.43,26.0,85.65,Grande saison sèche,72.9,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.31,25.53,87.26,Grande saison sèche,189.29999999999998,False,False
+2017-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.42,26.11,85.3,Grande saison sèche,42.599999999999994,True,False
+2017-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.79,26.08,86.97,Grande saison sèche,143.7,False,False
+2017-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.43,26.19,88.41,Grande saison sèche,72.9,True,False
+2017-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.54,26.45,87.59,Grande saison sèche,106.2,False,False
+2017-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.88,26.32,87.86,Grande saison des pluies,176.4,False,False
+2017-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,20.31,25.39,89.67,Grande saison des pluies,609.3,False,True
+2017-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,11.18,24.19,88.52,Grande saison des pluies,335.4,False,True
+2017-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.53,23.88,88.87,Petite saison sèche,135.9,False,False
+2017-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,7.92,24.61,89.58,Petite saison sèche,237.6,False,False
+2017-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,14.23,25.37,89.92,Petite saison des pluies,426.90000000000003,False,True
+2017-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.54,25.55,88.11,Petite saison des pluies,136.2,False,False
+2017-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.87,25.67,85.22,Grande saison sèche,26.1,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.79,25.48,88.0,Grande saison sèche,203.7,False,False
+2018-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.98,25.62,85.82,Grande saison sèche,29.4,True,False
+2018-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.63,26.22,87.24,Grande saison sèche,108.89999999999999,False,False
+2018-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.14,26.06,87.58,Grande saison sèche,94.2,True,False
+2018-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.43,26.09,87.99,Grande saison sèche,132.89999999999998,False,False
+2018-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.81,25.75,88.41,Grande saison des pluies,264.3,False,False
+2018-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,12.62,25.13,89.32,Grande saison des pluies,378.59999999999997,False,True
+2018-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.01,24.31,88.75,Grande saison des pluies,120.3,False,False
+2018-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.46,24.05,88.32,Petite saison sèche,163.8,False,False
+2018-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.3,24.54,90.14,Petite saison sèche,249.00000000000003,False,False
+2018-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.09,25.46,89.21,Petite saison des pluies,182.7,False,False
+2018-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.6,25.95,87.15,Petite saison des pluies,78.0,True,False
+2018-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.78,25.78,84.52,Grande saison sèche,53.4,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.15,25.41,87.87,Grande saison sèche,154.5,False,False
+2019-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.96,25.91,84.81,Grande saison sèche,28.799999999999997,True,False
+2019-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.54,26.38,86.44,Grande saison sèche,76.2,True,False
+2019-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.95,26.54,85.53,Grande saison sèche,118.5,False,False
+2019-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.18,26.67,87.46,Grande saison sèche,125.39999999999999,False,False
+2019-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.64,26.41,87.35,Grande saison des pluies,139.2,False,False
+2019-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,19.12,25.34,88.9,Grande saison des pluies,573.6,False,True
+2019-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.48,24.27,89.57,Grande saison des pluies,194.4,False,False
+2019-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.56,23.95,89.55,Petite saison sèche,196.79999999999998,False,False
+2019-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.63,24.72,90.9,Petite saison sèche,198.9,False,False
+2019-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.81,25.25,90.21,Petite saison des pluies,264.3,False,False
+2019-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.37,26.15,86.81,Petite saison des pluies,71.10000000000001,True,False
+2019-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.1,26.56,84.38,Grande saison sèche,63.0,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.69,25.67,87.66,Grande saison sèche,170.70000000000002,False,False
+2020-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.65,26.12,79.96,Grande saison sèche,19.5,True,False
+2020-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.65,26.72,83.61,Grande saison sèche,79.5,True,False
+2020-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,10.03,26.54,88.78,Grande saison sèche,300.9,False,False
+2020-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.83,26.59,88.64,Grande saison sèche,144.9,False,False
+2020-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.86,26.43,88.85,Grande saison des pluies,205.8,False,False
+2020-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,13.98,25.19,89.18,Grande saison des pluies,419.40000000000003,False,True
+2020-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.18,24.07,88.54,Grande saison des pluies,95.4,True,False
+2020-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.87,23.58,86.83,Petite saison sèche,56.1,True,False
+2020-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,13.63,24.55,89.46,Petite saison sèche,408.90000000000003,False,True
+2020-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,12.3,25.3,89.65,Petite saison des pluies,369.0,False,True
+2020-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.86,25.78,88.05,Petite saison des pluies,175.8,False,False
+2020-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.45,25.93,87.02,Grande saison sèche,73.5,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.51,25.56,87.39,Grande saison sèche,195.29999999999998,False,False
+2021-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.1,25.96,86.51,Grande saison sèche,63.0,True,False
+2021-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.71,26.16,87.1,Grande saison sèche,111.3,False,False
+2021-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.21,25.67,88.51,Grande saison sèche,126.3,False,False
+2021-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.03,26.28,88.76,Grande saison sèche,180.9,False,False
+2021-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.81,26.25,88.55,Grande saison des pluies,84.3,True,False
+2021-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,14.54,25.56,88.9,Grande saison des pluies,436.2,False,True
+2021-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.48,24.35,88.48,Grande saison des pluies,194.4,False,False
+2021-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.93,24.26,88.85,Petite saison sèche,207.89999999999998,False,False
+2021-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,10.31,25.03,90.03,Petite saison sèche,309.3,False,False
+2021-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.44,25.54,89.59,Petite saison des pluies,253.2,False,False
+2021-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.06,25.8,87.93,Petite saison des pluies,151.79999999999998,False,False
+2021-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.72,26.44,85.59,Grande saison sèche,51.6,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.01,25.6,88.24,Grande saison sèche,180.29999999999998,False,False
+2022-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.54,25.84,82.76,Grande saison sèche,106.2,False,False
+2022-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.7,26.16,87.15,Grande saison sèche,81.0,True,False
+2022-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.44,25.94,88.13,Grande saison sèche,133.20000000000002,False,False
+2022-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.41,26.17,87.52,Grande saison sèche,102.30000000000001,False,False
+2022-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,13.36,26.0,88.24,Grande saison des pluies,400.79999999999995,False,True
+2022-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,11.53,25.22,88.34,Grande saison des pluies,345.9,False,True
+2022-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,7.03,24.04,87.48,Grande saison des pluies,210.9,False,False
+2022-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.83,23.72,88.54,Petite saison sèche,144.9,False,False
+2022-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,56.28,24.14,90.81,Petite saison sèche,1688.4,False,True
+2022-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.71,25.39,89.49,Petite saison des pluies,141.3,False,False
+2022-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.81,25.67,86.88,Petite saison des pluies,114.3,False,False
+2022-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.75,25.86,83.43,Grande saison sèche,22.5,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,9.66,25.34,87.39,Grande saison sèche,289.8,False,False
+2023-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.59,25.38,83.4,Grande saison sèche,17.7,True,False
+2023-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.93,26.19,86.38,Grande saison sèche,117.9,False,False
+2023-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.03,26.16,87.16,Grande saison sèche,120.9,False,False
+2023-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.27,26.41,86.74,Grande saison sèche,98.1,False,False
+2023-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,12.33,26.58,86.97,Grande saison des pluies,369.9,False,True
+2023-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,24.71,25.2,89.19,Grande saison des pluies,741.3000000000001,False,True
+2023-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.01,24.99,90.02,Grande saison des pluies,180.29999999999998,False,False
+2023-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.88,24.56,89.85,Petite saison sèche,146.4,False,False
+2023-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,9.51,25.04,90.63,Petite saison sèche,285.3,False,False
+2023-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.54,25.62,89.29,Petite saison des pluies,196.2,False,False
+2023-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.06,26.21,87.8,Petite saison des pluies,121.79999999999998,False,False
+2023-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.94,26.5,81.01,Grande saison sèche,28.2,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.72,25.73,87.36,Grande saison sèche,201.6,False,False
+2024-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.27,26.86,84.84,Grande saison sèche,68.1,True,False
+2024-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.62,27.29,84.55,Grande saison sèche,18.6,True,False
+2024-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.05,27.25,85.72,Grande saison sèche,151.5,False,False
+2024-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.01,27.7,84.83,Grande saison sèche,90.3,True,False
+2024-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.08,27.4,85.58,Grande saison des pluies,122.4,False,False
+2024-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.35,25.89,88.49,Grande saison des pluies,250.5,False,False
+2024-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.78,24.69,87.26,Grande saison des pluies,83.39999999999999,True,False
+2024-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.96,24.42,87.41,Petite saison sèche,88.8,True,False
+2024-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,23.54,24.74,89.0,Petite saison sèche,706.1999999999999,False,True
+2024-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,27.52,25.44,90.28,Petite saison des pluies,825.6,False,True
+2024-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.1,26.11,87.34,Petite saison des pluies,63.0,True,False
+2024-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.03,26.38,84.05,Grande saison sèche,90.89999999999999,True,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,7.12,26.18,86.62,Grande saison sèche,213.6,False,False
+2025-01-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.63,26.26,84.56,Grande saison sèche,18.9,True,False
+2025-02-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,2.56,26.43,87.22,Grande saison sèche,76.8,True,False
+2025-03-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,1.89,26.18,88.5,Grande saison sèche,56.699999999999996,True,False
+2025-04-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.3,26.57,87.63,Grande saison sèche,99.0,False,False
+2025-05-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.23,26.34,86.15,Grande saison des pluies,126.9,False,False
+2025-06-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,13.16,25.56,88.65,Grande saison des pluies,394.8,False,True
+2025-07-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.39,24.05,87.33,Grande saison des pluies,101.7,False,False
+2025-08-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,0.93,23.68,87.65,Petite saison sèche,27.900000000000002,True,False
+2025-09-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,3.9,24.62,88.11,Petite saison sèche,117.0,False,False
+2025-10-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,8.59,25.46,87.82,Petite saison des pluies,257.7,False,False
+2025-11-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,5.8,25.87,86.39,Petite saison des pluies,174.0,False,False
+2025-12-01,San_Pedro,Côte d'Ivoire,4.75,-6.64,6.07,25.99,85.86,Grande saison sèche,182.10000000000002,False,False
+,San_Pedro,Côte d'Ivoire,4.75,-6.64,4.53,25.58,87.15,Grande saison sèche,135.9,False,False
+2015-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.21,25.16,54.19,Grande saison sèche,6.3,True,False
+2015-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.26,27.54,70.87,Grande saison sèche,97.8,False,False
+2015-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.01,27.63,72.38,Grande saison sèche,120.3,False,False
+2015-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.18,27.03,80.95,Grande saison sèche,125.39999999999999,False,False
+2015-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.1,26.66,84.04,Grande saison des pluies,122.99999999999999,False,False
+2015-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.69,25.44,87.59,Grande saison des pluies,200.70000000000002,False,True
+2015-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.86,25.34,84.68,Grande saison des pluies,85.8,False,False
+2015-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.3,25.86,79.2,Petite saison sèche,69.0,False,False
+2015-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.44,26.87,75.67,Petite saison sèche,103.2,False,False
+2015-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.59,26.08,85.16,Petite saison des pluies,197.7,False,True
+2015-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.14,25.89,80.88,Petite saison des pluies,94.2,False,False
+2015-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.14,24.57,53.33,Grande saison sèche,4.2,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.4,26.16,75.72,Grande saison sèche,102.0,False,False
+2016-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.11,27.18,38.43,Grande saison sèche,3.3,True,False
+2016-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.51,29.14,40.89,Grande saison sèche,15.3,True,False
+2016-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.91,29.44,67.41,Grande saison sèche,87.30000000000001,False,False
+2016-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.51,29.01,72.72,Grande saison sèche,75.3,False,False
+2016-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.65,28.19,74.65,Grande saison des pluies,139.5,False,False
+2016-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.88,25.79,85.11,Grande saison des pluies,176.4,False,False
+2016-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.34,25.82,80.16,Grande saison des pluies,70.19999999999999,False,False
+2016-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.68,26.23,78.32,Petite saison sèche,110.4,False,False
+2016-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.01,25.73,82.31,Petite saison sèche,150.29999999999998,False,False
+2016-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.78,26.46,82.73,Petite saison des pluies,143.4,False,False
+2016-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.08,27.06,77.42,Petite saison des pluies,62.400000000000006,False,False
+2016-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.77,26.94,63.51,Grande saison sèche,23.1,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.94,27.24,70.37,Grande saison sèche,88.2,False,False
+2017-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.4,28.32,50.25,Grande saison sèche,12.0,True,False
+2017-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.82,28.82,62.0,Grande saison sèche,54.6,False,False
+2017-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.06,28.76,69.88,Grande saison sèche,61.800000000000004,False,False
+2017-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.11,28.47,72.98,Grande saison sèche,93.3,False,False
+2017-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.02,27.8,77.2,Grande saison des pluies,120.6,False,False
+2017-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,7.28,25.71,86.47,Grande saison des pluies,218.4,False,True
+2017-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.8,25.33,83.72,Grande saison des pluies,84.0,False,False
+2017-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.29,26.16,77.18,Petite saison sèche,68.7,False,False
+2017-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.28,26.51,79.1,Petite saison sèche,128.4,False,False
+2017-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.33,26.29,83.03,Petite saison des pluies,129.9,False,False
+2017-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.23,26.39,79.55,Petite saison des pluies,66.9,False,False
+2017-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.35,27.42,61.51,Grande saison sèche,10.5,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.91,27.16,73.6,Grande saison sèche,87.30000000000001,False,False
+2018-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.08,27.86,47.32,Grande saison sèche,2.4,True,False
+2018-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.71,29.6,59.2,Grande saison sèche,111.3,False,False
+2018-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.56,27.34,77.66,Grande saison sèche,136.79999999999998,False,False
+2018-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.65,27.25,78.94,Grande saison sèche,109.5,False,False
+2018-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.06,26.6,82.43,Grande saison des pluies,151.79999999999998,False,False
+2018-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,7.16,25.53,86.5,Grande saison des pluies,214.8,False,True
+2018-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.16,24.82,86.78,Grande saison des pluies,124.80000000000001,False,False
+2018-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.71,25.23,82.33,Petite saison sèche,141.3,False,False
+2018-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.44,25.03,87.66,Petite saison sèche,163.20000000000002,False,False
+2018-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.7,25.68,85.8,Petite saison des pluies,141.0,False,False
+2018-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.01,26.25,82.45,Petite saison des pluies,60.3,False,False
+2018-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.17,26.66,58.84,Grande saison sèche,5.1000000000000005,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.78,26.47,76.38,Grande saison sèche,113.39999999999999,False,False
+2019-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.34,28.06,47.21,Grande saison sèche,10.200000000000001,True,False
+2019-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.08,28.69,61.38,Grande saison sèche,62.400000000000006,False,False
+2019-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.63,28.97,63.44,Grande saison sèche,78.89999999999999,False,False
+2019-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.19,27.78,79.35,Grande saison sèche,185.70000000000002,False,True
+2019-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.21,27.29,80.16,Grande saison des pluies,96.3,False,False
+2019-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.66,26.05,85.71,Grande saison des pluies,169.8,False,False
+2019-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.44,25.45,83.99,Grande saison des pluies,133.20000000000002,False,False
+2019-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.51,25.68,80.48,Petite saison sèche,105.3,False,False
+2019-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,8.36,25.5,86.71,Petite saison sèche,250.79999999999998,False,True
+2019-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,8.28,25.53,87.69,Petite saison des pluies,248.39999999999998,False,True
+2019-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.35,26.23,84.18,Petite saison des pluies,70.5,False,False
+2019-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.49,26.04,71.21,Grande saison sèche,14.7,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.96,26.76,75.99,Grande saison sèche,118.8,False,False
+2020-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.04,26.63,50.93,Grande saison sèche,1.2,True,False
+2020-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.48,29.19,44.87,Grande saison sèche,14.399999999999999,True,False
+2020-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.71,28.48,73.29,Grande saison sèche,141.3,False,False
+2020-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.47,27.74,78.79,Grande saison sèche,104.10000000000001,False,False
+2020-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.44,27.23,82.78,Grande saison des pluies,163.20000000000002,False,False
+2020-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,7.49,25.79,86.65,Grande saison des pluies,224.70000000000002,False,True
+2020-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.75,24.88,86.02,Grande saison des pluies,112.5,False,False
+2020-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.94,25.33,78.38,Petite saison sèche,58.199999999999996,False,False
+2020-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.13,25.88,82.38,Petite saison sèche,153.9,False,False
+2020-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.47,25.61,85.93,Petite saison des pluies,194.1,False,True
+2020-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.64,26.32,79.67,Petite saison des pluies,49.199999999999996,True,False
+2020-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.37,27.48,69.01,Grande saison sèche,41.1,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.5,26.7,74.98,Grande saison sèche,105.0,False,False
+2021-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.89,28.31,61.72,Grande saison sèche,26.7,True,False
+2021-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.88,29.18,61.18,Grande saison sèche,56.4,False,False
+2021-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.99,28.22,71.7,Grande saison sèche,89.7,False,False
+2021-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.7,27.64,77.9,Grande saison sèche,141.0,False,False
+2021-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.93,27.82,76.96,Grande saison des pluies,87.9,False,False
+2021-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,7.52,26.24,82.95,Grande saison des pluies,225.6,False,True
+2021-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.57,24.88,86.42,Grande saison des pluies,137.10000000000002,False,False
+2021-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.65,25.32,84.11,Petite saison sèche,169.5,False,False
+2021-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,7.91,25.47,86.19,Petite saison sèche,237.3,False,True
+2021-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.83,25.9,86.62,Petite saison des pluies,144.9,False,False
+2021-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.16,25.96,85.51,Petite saison des pluies,94.80000000000001,False,False
+2021-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.41,26.33,72.05,Grande saison sèche,12.299999999999999,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.95,26.76,77.85,Grande saison sèche,118.5,False,False
+2022-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.58,26.3,54.65,Grande saison sèche,17.4,True,False
+2022-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.66,29.31,55.7,Grande saison sèche,19.8,True,False
+2022-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.9,28.71,69.88,Grande saison sèche,87.0,False,False
+2022-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.1,27.21,79.34,Grande saison sèche,183.0,False,True
+2022-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,7.21,26.06,87.18,Grande saison des pluies,216.3,False,True
+2022-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,8.44,25.31,87.24,Grande saison des pluies,253.2,False,True
+2022-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.57,24.74,87.08,Grande saison des pluies,137.10000000000002,False,False
+2022-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.93,24.61,86.52,Petite saison sèche,147.89999999999998,False,False
+2022-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,12.15,24.78,88.06,Petite saison sèche,364.5,False,True
+2022-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.08,25.64,86.81,Petite saison des pluies,152.4,False,False
+2022-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.43,25.64,80.9,Petite saison des pluies,72.9,False,False
+2022-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.45,24.8,72.71,Grande saison sèche,13.5,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.63,26.07,78.12,Grande saison sèche,138.9,False,False
+2023-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.26,25.84,63.47,Grande saison sèche,7.800000000000001,True,False
+2023-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.77,28.44,62.39,Grande saison sèche,23.1,True,False
+2023-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.84,27.54,76.29,Grande saison sèche,205.2,False,True
+2023-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.93,27.15,81.37,Grande saison sèche,117.9,False,False
+2023-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.71,26.81,84.73,Grande saison des pluies,171.3,False,False
+2023-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,12.8,25.49,88.76,Grande saison des pluies,384.0,False,True
+2023-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.33,25.69,88.0,Grande saison des pluies,189.9,False,True
+2023-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.5,25.34,87.63,Petite saison sèche,75.0,False,False
+2023-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.66,25.9,86.82,Petite saison sèche,109.80000000000001,False,False
+2023-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.74,26.02,86.86,Petite saison des pluies,142.20000000000002,False,False
+2023-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.25,26.4,85.95,Petite saison des pluies,127.5,False,False
+2023-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.49,25.52,66.83,Grande saison sèche,14.7,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,4.37,26.33,80.01,Grande saison sèche,131.1,False,False
+2024-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.47,28.08,58.32,Grande saison sèche,14.1,True,False
+2024-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.24,29.92,52.5,Grande saison sèche,7.199999999999999,True,False
+2024-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,6.09,28.92,74.35,Grande saison sèche,182.7,False,True
+2024-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.34,28.57,77.63,Grande saison sèche,100.19999999999999,False,False
+2024-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.73,28.31,77.78,Grande saison des pluies,81.9,False,False
+2024-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.23,26.74,83.33,Grande saison des pluies,156.9,False,False
+2024-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.88,26.6,77.77,Grande saison des pluies,56.4,False,False
+2024-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.58,27.12,73.56,Petite saison sèche,77.4,False,False
+2024-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.75,27.34,74.82,Petite saison sèche,82.5,False,False
+2024-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,8.21,26.33,84.96,Petite saison des pluies,246.3,False,True
+2024-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.82,26.65,74.24,Petite saison des pluies,24.599999999999998,True,False
+2024-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.07,27.56,54.93,Grande saison sèche,2.1,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.88,27.67,72.06,Grande saison sèche,86.39999999999999,False,False
+2025-01-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.23,28.94,48.04,Grande saison sèche,6.9,True,False
+2025-02-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,0.96,30.04,54.43,Grande saison sèche,28.799999999999997,True,False
+2025-03-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.59,29.37,67.46,Grande saison sèche,77.69999999999999,False,False
+2025-04-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.21,29.47,67.54,Grande saison sèche,66.3,False,False
+2025-05-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,3.52,28.6,71.21,Grande saison des pluies,105.6,False,False
+2025-06-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.23,26.94,80.18,Grande saison des pluies,156.9,False,False
+2025-07-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.18,26.94,71.51,Grande saison des pluies,35.4,True,False
+2025-08-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.53,27.63,66.57,Petite saison sèche,45.9,True,False
+2025-09-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.91,26.97,75.89,Petite saison sèche,177.3,False,False
+2025-10-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,5.42,26.11,82.69,Petite saison des pluies,162.6,False,False
+2025-11-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.41,26.92,76.04,Petite saison des pluies,72.30000000000001,False,False
+2025-12-01,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,1.29,27.71,66.82,Grande saison sèche,38.7,True,False
+,Yamoussoukro,Côte d'Ivoire,6.82,-5.27,2.71,27.96,69.09,Grande saison sèche,81.3,False,False
